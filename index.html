@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Controle de Fechamento</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <img src="images/prato.png" alt="Logo do restaurante">
+            <h2>Restaurante</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li class="active">Dashboard</li>
+                <li>Checklist</li>
+                <li>Estoque</li>
+                <li>Funcionários</li>
+                <li>Relatórios</li>
+            </ul>
+        </nav>
+
+        <div class="system-info">
+            <p>Sistema de Fechamento</p>
+            <span>Versão 1.0.0</span>
+        </div>
+
+    </aside>
+
+    <!-- conteúdo principal -->
+
+    <div class="container">
+
+        <header class="header">
+            <h1>Controle de Fechamento de Loja</h1>
+            <p>Checklist diário de encerramento</p>
+        </header>
+
+        <main class="main-content">
+
+            <section class="cards">
+
+                <!-- financeiro -->
+
+                <div class="card">
+
+                    <h2>Financeiro</h2>
+                    <ul>
+                        <li>Guardar dinheiro</li>
+                        <li>Guardar celular</li>
+                    </ul>
+
+                    <p class="status pendente"> Pendente </p>
+
+                </div>
+
+                <!-- organização -->
+
+                <div class="card">
+
+                    <h2>Organização</h2>
+                    <ul>
+                        <li>Guardar as coisas no estoque</li>
+                        <li>Conferir cozinha</li>
+                        <li>Conferir atendimento</li>
+                    </ul>
+
+                    <p class="status concluido"> Concluído </p>
+
+                </div>
+
+                <!-- energia -->
+
+                <div class="card">
+
+                    <h2>Energia</h2>
+                    <ul>
+                        <li>Desligar ar-condicionado</li>
+                        <li>Desligar todas as luzes</li>
+                    </ul>
+
+                    <p class="status concluido"> Concluído </p>
+
+                </div>
+
+                <!-- sala de descanso -->
+
+                <div class="card">
+
+                    <h2>Sala de Descanso</h2>
+                    <ul>
+                        <li>Fechar janela</li>
+                        <li>Desligar ventilador</li>
+                        <li>Desligar luz</li>
+                        <li>Fechar porta</li>
+                    </ul>
+
+                    <p class="status pendente"> Pendente </p>
+
+                </div>
+
+                <!-- segurança -->
+
+                <div class="card">
+
+                    <h2>Segurança</h2>
+                    <ul>
+                        <li>Fechar porta estoque</li>
+                        <li>Fechar porta cozinha</li>
+                        <li>Fechar porta escritório</li>
+                        <li>Fechar porta corredor</li>
+                        <li>Conferir porta estoque externo</li>
+                    </ul>
+
+                    <p class="status andamento"> Em andamento </p>
+
+                </div>
+
+                <!-- fechamento final -->
+
+                <div class="card">
+
+                    <h2>Fechamento Final</h2>
+                    <ul>
+                        <li>Ativar alarme</li>
+                        <li>Fechar portão da loja</li>
+                    </ul>
+
+                    <p class="status pendente"> Pendente </p>
+
+                </div>
+
+            </section>
+
+            <!-- legenda -->
+
+            <section class="legend">
+
+                <h3>Legenda de Status</h3>
+                
+                <div class="legend-status">
+
+                    <p class="status concluido"> Concluído </p>
+
+                    <p class="status andamento"> Em andamento </p>
+
+                    <p class="status pendente"> Pendente </p>
+                    
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
